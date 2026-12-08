@@ -15,7 +15,13 @@ Explore the available leagues and seasons, compare clubs by points, goals and de
 
 ![Desktop browser report](docs/screenshots/desktop.jpg)
 
-[Filtered view](docs/screenshots/filtered.jpg) · [Mobile view](docs/screenshots/mobile.jpg)
+### Filtered league comparison
+
+![Club rankings and history for the selected league](docs/screenshots/filtered.jpg)
+
+### Mobile report
+
+<img src="docs/screenshots/mobile.jpg" alt="Mobile league comparison with club history" width="390">
 
 Generate the standalone report locally:
 
